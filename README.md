@@ -120,3 +120,8 @@ python3 build.py
 - An invalid key or missing API access exits with the API error and does not write an empty report.
 
 Based on the MCNC `meraki-wifi-health` v0.1.4 package. Community project; not affiliated with, endorsed by, or supported by Cisco Meraki or MCNC.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
+
